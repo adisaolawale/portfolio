@@ -1,0 +1,103 @@
+"use client";
+import Reveal from "./Reveal";
+
+const skills = [
+  {
+    cat: "Backend", catSub: "Engineering",
+    tags: ["Node.js", "Express", "TypeScript", "REST APIs", "Socket.io", "BullMQ", "Node Cron"],
+  },
+  {
+    cat: "Databases", catSub: "& Storage",
+    tags: ["PostgreSQL", "Prisma", "Redis", "Neon", "Upstash", "Cloudinary"],
+  },
+  {
+    cat: "Frontend", catSub: "& Mobile",
+    tags: ["React Native", "Next.js", "Tailwind CSS", "React", "HTML/CSS"],
+    gray: [3, 4],
+  },
+  {
+    cat: "DevOps", catSub: "& Tools",
+    tags: ["Git · GitHub", "Docker", "Vercel", "Render", "Postman", "Swagger"],
+    gray: [2, 3, 4],
+  },
+  {
+    cat: "Integrations", catSub: "& APIs",
+    tags: ["Paystack", "Gemini AI", "Nodemailer", "JWT", "OAuth"],
+    gray: [2, 3, 4],
+  },
+  {
+    cat: "Architecture", catSub: "& Design",
+    tags: ["RBAC", "Monolith", "System Design", "DB Schema", "Caching"],
+    gray: [2, 3, 4],
+  },
+];
+
+export default function Skills() {
+  return (
+    <section id="skills" style={{ padding: "100px 60px" }}>
+      <div style={{
+        background: "var(--bg2)", borderRadius: 24, padding: "60px",
+        maxWidth: 1200, margin: "0 auto",
+      }}>
+        <p style={{ fontFamily: "JetBrains Mono, monospace", fontSize: "0.75rem", color: "var(--purple-light)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 12 }}>
+          {"// what I work with"}
+        </p>
+        <h2 style={{ fontFamily: "Syne, sans-serif", fontSize: "clamp(2rem, 4vw, 2.8rem)", fontWeight: 800, letterSpacing: "-0.02em" }}>
+          Skills & Technologies
+        </h2>
+
+        <Reveal style={{
+          display: "grid", gridTemplateColumns: "repeat(3, 1fr)",
+          gap: 20, marginTop: 40,
+        }}>
+          {skills.map((s, i) => (
+            <div
+              key={i}
+              style={{
+                background: "var(--bg3)", border: "1px solid var(--card-border)",
+                borderRadius: 14, padding: 24,
+                transition: "border-color 0.2s, transform 0.2s",
+              }}
+              onMouseEnter={(e) => {
+                (e.currentTarget as HTMLDivElement).style.borderColor = "var(--purple-border)";
+                (e.currentTarget as HTMLDivElement).style.transform = "translateY(-4px)";
+              }}
+              onMouseLeave={(e) => {
+                (e.currentTarget as HTMLDivElement).style.borderColor = "var(--card-border)";
+                (e.currentTarget as HTMLDivElement).style.transform = "translateY(0)";
+              }}
+            >
+              <p style={{ fontFamily: "Syne, sans-serif", fontWeight: 700, fontSize: "0.95rem", marginBottom: 14 }}>
+                <span style={{ color: "var(--purple-light)" }}>{s.cat}</span> {s.catSub}
+              </p>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                {s.tags.map((tag, j) => {
+                  const isGray = s.gray?.includes(j);
+                  return (
+                    <span key={j} style={{
+                      background: isGray ? "rgba(255,255,255,0.04)" : "rgba(127,0,255,0.1)",
+                      border: `1px solid ${isGray ? "var(--card-border)" : "var(--purple-border)"}`,
+                      color: isGray ? "var(--muted)" : "var(--purple-light)",
+                      padding: "4px 12px", borderRadius: 999,
+                      fontSize: "0.74rem", fontFamily: "JetBrains Mono, monospace",
+                    }}>
+                      {tag}
+                    </span>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </Reveal>
+      </div>
+
+      <style>{`
+        @media (max-width: 900px) {
+          #skills > div > div:last-child { grid-template-columns: 1fr !important; }
+          #skills { padding: 70px 24px !important; }
+          #skills > div { padding: 36px 24px !important; }
+        }
+      `}</style>
+    </section>
+  );
+}
