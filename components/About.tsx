@@ -72,7 +72,7 @@ export default function About() {
           <div className="text-col">
             {[
               <>I&apos;m a <span style={{ color: "var(--purple-light)" }}>backend engineer and software developer</span> currently studying Computer Science Education at the University of Ilorin, Nigeria. Passionate about building systems that scale and products that matter.</>,
-              <>I&apos;m the solo founder of <span style={{ color: "var(--purple-light)" }}>Timely</span> — a social workspace platform built for Nigerian university students, with a vision to expand across Africa. I also take freelance backend contracts via Fiverr and Upwork.</>,
+              <>I&apos;m the solo founder of <span style={{ color: "var(--purple-light)" }}>AyeoLab</span> — a social workspace platform built for Nigerian university students, with a vision to expand across Africa. I also take freelance backend contracts via Fiverr and Upwork.</>,
               <>When I&apos;m not shipping code, I write music under the artist name <span style={{ color: "var(--purple-light)" }}>Adisa</span>, explore Yoruba cultural identity, and think about how technology can serve underrepresented communities.</>,
             ].map((text, i) => (
               <p key={i} style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "0.95rem" }}>{text}</p>

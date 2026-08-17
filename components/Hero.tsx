@@ -74,7 +74,7 @@ export default function Hero() {
         fontWeight: 600, color: "var(--muted)",
         marginTop: 12, letterSpacing: "0.01em",
       }}>
-        Backend Engineer · Fullstack Deverloper
+        Backend Engineer · Fullstack Developer
       </motion.p>
 
       <motion.p {...fadeUp(0.3)} style={{

@@ -82,7 +82,7 @@ export default function Navbar() {
         fontFamily: "Syne, sans-serif", fontWeight: 800, fontSize: "1.1rem",
         color: "var(--purple-light)", letterSpacing: "-0.02em", textDecoration: "none",
       }}>
-        afeez.dev
+        olawale.dev
       </a>
 
       {/* Desktop nav */}

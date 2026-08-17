@@ -21,8 +21,13 @@ const myFont = localFont({
 
 
 export const metadata: Metadata = {
-  title: "Abdulafeez · Backend Engineer & Software Developer",
-  description: "Backend engineer, software developer, and founder of Timely — building production-grade systems and elegant digital experiences.",
+  title: "Olawale · Backend Engineer & Software Developer",
+  description: "Backend engineer, software developer, and founder of Ayeo — building production-grade systems and elegant digital experiences.",
+  icons: {
+    icon: '/icon.svg',
+    shortcut: '/icon.svg',
+    apple: '/icon.svg',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

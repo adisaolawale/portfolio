@@ -5,7 +5,7 @@ const projects = [
   {
     emoji: "⚡",
     bg: "linear-gradient(135deg, #1a0033, #0d001a)",
-    name: "Timely",
+    name: "Ayeo",
     tags: ["TypeScript", "PostgreSQL", "React Native"],
     gray: [2],
     desc: "Social workspace platform for Nigerian university students. Features hubs, groups, Focus Mode, AI tools, marketplace, and real-time messaging.",
@@ -35,7 +35,7 @@ const projects = [
   {
     emoji: "📱",
     bg: "linear-gradient(135deg, #001a10, #000d08)",
-    name: "Timely Mobile UI",
+    name: "Ayeo Mobile UI",
     tags: ["React Native", "RN Paper", "Design System"],
     gray: [2],
     desc: "Full mobile design system with color tokens, typography, frosted glass nav, and component library. Light & dark mode.",
