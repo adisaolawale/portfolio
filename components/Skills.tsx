@@ -1,34 +1,162 @@
 "use client";
 import Reveal from "./Reveal";
 
+// const skills = [
+//   {
+//     cat: "Backend", catSub: "Engineering",
+//     tags: ["Node.js", "Express", "TypeScript", "REST APIs", "Socket.io", "BullMQ", "Node Cron"],
+//   },
+//   {
+//     cat: "Databases", catSub: "& Storage",
+//     tags: ["PostgreSQL", "Prisma", "Redis", "Neon", "Upstash", "Cloudinary"],
+//   },
+//   {
+//     cat: "Frontend", catSub: "& Mobile",
+//     tags: ["React Native", "Next.js", "Tailwind CSS", "React", "HTML/CSS"],
+//     gray: [3, 4],
+//   },
+//   {
+//     cat: "DevOps", catSub: "& Tools",
+//     tags: ["Git · GitHub", "Docker", "Vercel", "Render", "Postman", "Swagger"],
+//     gray: [2, 3, 4],
+//   },
+//   {
+//     cat: "Integrations", catSub: "& APIs",
+//     tags: ["Paystack", "Gemini AI", "Nodemailer", "JWT", "OAuth"],
+//     gray: [2, 3, 4],
+//   },
+//   {
+//     cat: "Architecture", catSub: "& Design",
+//     tags: ["RBAC", "Monolith", "System Design", "DB Schema", "Caching"],
+//     gray: [2, 3, 4],
+//   },
+// ];
+
+
+
 const skills = [
   {
-    cat: "Backend", catSub: "Engineering",
-    tags: ["Node.js", "Express", "TypeScript", "REST APIs", "Socket.io", "BullMQ", "Node Cron"],
+    cat: "Backend",
+    catSub: "Engineering",
+    tags: [
+      "Python",
+      "FastAPI",
+      "Node.js",
+      "Express.js",
+      "TypeScript",
+      "REST APIs",
+      "WebSockets",
+      "Background Jobs",
+    ],
   },
+
   {
-    cat: "Databases", catSub: "& Storage",
-    tags: ["PostgreSQL", "Prisma", "Redis", "Neon", "Upstash", "Cloudinary"],
+    cat: "Frontend",
+    catSub: "& Mobile",
+    tags: [
+      "Next.js",
+      "React",
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Tailwind CSS",
+      "Responsive UI",
+      "Component Design",
+    ],
+    gray: [6, 7],
   },
+
   {
-    cat: "Frontend", catSub: "& Mobile",
-    tags: ["React Native", "Next.js", "Tailwind CSS", "React", "HTML/CSS"],
-    gray: [3, 4],
+    cat: "Databases",
+    catSub: "& Data",
+    tags: [
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "SQL",
+      "Database Design",
+      "Data Modeling",
+      "NumPy",
+      "Pandas",
+    ],
   },
+
   {
-    cat: "DevOps", catSub: "& Tools",
-    tags: ["Git · GitHub", "Docker", "Vercel", "Render", "Postman", "Swagger"],
-    gray: [2, 3, 4],
+    cat: "Data",
+    catSub: "Analytics & Science",
+    tags: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Data Cleaning",
+      "Exploratory Analysis",
+      "Data Visualization",
+    ],
+    gray: [0, 6, 7],
   },
+
   {
-    cat: "Integrations", catSub: "& APIs",
-    tags: ["Paystack", "Gemini AI", "Nodemailer", "JWT", "OAuth"],
-    gray: [2, 3, 4],
+    cat: "AI",
+    catSub: "& Integrations",
+    tags: [
+      "AI APIs",
+      "Gemini",
+      "LLM Integration",
+      "Prompt Engineering",
+      "AI Features",
+      "Paystack",
+      "Cloudinary",
+      "Nodemailer",
+    ],
+    gray: [5, 6, 7],
   },
+
   {
-    cat: "Architecture", catSub: "& Design",
-    tags: ["RBAC", "Monolith", "System Design", "DB Schema", "Caching"],
-    gray: [2, 3, 4],
+    cat: "Automation",
+    catSub: "& Workflows",
+    tags: [
+      "Workflow Automation",
+      "API Integrations",
+      "Cron Jobs",
+      "BullMQ",
+      "Node Cron",
+      "Background Processing",
+      "Webhooks",
+      "Process Automation",
+    ],
+  },
+
+  {
+    cat: "DevOps",
+    catSub: "& Deployment",
+    tags: [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Vercel",
+      "Render",
+      "Redis",
+      "Postman",
+      "Swagger",
+    ],
+    gray: [3, 4, 6, 7],
+  },
+
+  {
+    cat: "Architecture",
+    catSub: "& Security",
+    tags: [
+      "System Design",
+      "JWT",
+      "OAuth",
+      "RBAC",
+      "Authentication",
+      "Authorization",
+      "Caching",
+      "API Design",
+    ],
   },
 ];
 

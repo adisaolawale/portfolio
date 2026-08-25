@@ -3,11 +3,12 @@ import { useState } from "react";
 import Reveal from "./Reveal";
 
 const services = [
-  "Backend API Development",
-  "Full-Stack Web & Mobile",
-  "Database Design & Architecture",
-  "Technical Consulting",
-  "Open Source Collaboration",
+  "Backend & API Development",
+  "Full-Stack Web Development",
+  "Mobile App Development",
+  "Automation & API Integrations",
+  "AI Integration & AI-Powered Features",
+  "Data Analytics & Visualization",
 ];
 
 const socials = [
@@ -118,8 +119,15 @@ export default function Contact() {
               <h3 style={{ fontFamily: "Syne, sans-serif", fontWeight: 700, fontSize: "1.2rem", marginBottom: 14 }}>
                 Always open to new opportunities
               </h3>
-              <p style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "0.9rem" }}>
+              {/* <p style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "0.9rem" }}>
                 Whether you have a specific project in mind or just want to explore possibilities, I&apos;d love to connect. I&apos;m especially interested in backend contracts, full-stack builds, and African tech ventures.
+              </p> */}
+              <p style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "0.9rem" }}>
+                Whether you need a backend system, full-stack application, automated
+                workflow, AI integration, or data analysis, I&apos;m interested in
+                building practical solutions that solve real problems. I&apos;m open to
+                freelance projects, collaborations, and opportunities to build useful
+                technology.
               </p>
               <div style={{ marginTop: 24, display: "flex", flexDirection: "column", gap: 10 }}>
                 {services.map((s) => (

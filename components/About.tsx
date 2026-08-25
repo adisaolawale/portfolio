@@ -25,58 +25,57 @@ export default function About() {
 
           {/* Stats — left on desktop, TOP on mobile */}
           <div className="stats-col">
-          <Image
-             src="/portrait.png"
-             alt="Example"
-             width={300}
-             height={300}
-             style={{ borderRadius: 12 }}
-          />
-           </div>
-          {/**<div className="stats-col">
-            {stats.map((s, i) => (
-              <div
+            <Image
+              src="/portrait.png"
+              alt="Example"
+              width={300}
+              height={300}
+              style={{ borderRadius: 12 }}
+            />
+          </div>
+
+
+          {/* <div className="text-col">
+
+            {[
+              <>I&apos;m a <span style={{ color: "var(--purple-light)" }}>software engineer and backend developer</span> currently studying Computer Science Education at the University of Ilorin, Nigeria. I enjoy building practical systems, scalable backends, and products that solve real problems.</>,
+
+              <>I&apos;m the founder and lead developer of <span style={{ color: "var(--purple-light)" }}>Ayeo Lab</span> — an AI-powered student workspace designed to help university students learn, study, organize their academic work, and collaborate more effectively.</>,
+
+              <>Alongside software engineering, I&apos;m developing my skills in <span style={{ color: "var(--purple-light)" }}>data analytics and data science</span>, working with Python, SQL, data analysis, visualization, and machine learning as I expand my ability to turn data into useful insights and intelligent products.</>,
+
+            ].map((text, i) => (
+
+              <p key={i} style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "0.95rem" }}>{text}</p>
+
+            ))}
+
+          </div> */}
+
+          <div className="text-col">
+
+            {[
+              <>I&apos;m a <span style={{ color: "var(--purple-light)" }}>software engineer and backend developer</span> studying Computer Science Education at the University of Ilorin, Nigeria. I build practical software, scalable backend systems, automated workflows, and products that solve real-world problems.</>,
+
+              <>I&apos;m the founder and lead developer of <span style={{ color: "var(--purple-light)" }}>Ayeo Lab</span> — an AI-powered student workspace designed to help university students learn, study, organize their academic work, and collaborate more effectively.</>,
+
+              <>Alongside software engineering, I&apos;m developing my expertise in <span style={{ color: "var(--purple-light)" }}>data analytics and data science</span>, working with Python, SQL, data analysis, visualization, and machine learning. I&apos;m interested in turning data into useful insights, smarter systems, and better decisions.</>,
+
+            ].map((text, i) => (
+
+              <p
                 key={i}
-                className="stat-card"
                 style={{
-                  background: "var(--card)", border: "1px solid var(--card-border)",
-                  borderRadius: 12, padding: "18px 22px",
-                  display: "flex", alignItems: "center", gap: 16,
-                  transition: "border-color 0.2s, transform 0.2s",
-                }}
-                onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLDivElement).style.borderColor = "var(--purple-border)";
-                  (e.currentTarget as HTMLDivElement).style.transform = "translateX(4px)";
-                }}
-                onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLDivElement).style.borderColor = "var(--card-border)";
-                  (e.currentTarget as HTMLDivElement).style.transform = "translateX(0)";
+                  color: "var(--muted)",
+                  lineHeight: 1.8,
+                  fontSize: "0.95rem",
                 }}
               >
-                <div style={{
-                  width: 40, height: 40, background: "var(--purple-dim)",
-                  borderRadius: 10, display: "flex", alignItems: "center",
-                  justifyContent: "center", fontSize: "1.2rem", flexShrink: 0,
-                }}>
-                  {s.icon}
-                </div>
-                <div>
-                  <h4 style={{ fontFamily: "Syne, sans-serif", fontWeight: 700, fontSize: "1.05rem" }}>{s.title}</h4>
-                  <p style={{ color: "var(--muted)", fontSize: "0.8rem", marginTop: 2 }}>{s.sub}</p>
-                </div>
-              </div>
-            ))}
-          </div>*/}
+                {text}
+              </p>
 
-          {/* Text — right on desktop, BOTTOM on mobile */}
-          <div className="text-col">
-            {[
-              <>I&apos;m a <span style={{ color: "var(--purple-light)" }}>backend engineer and software developer</span> currently studying Computer Science Education at the University of Ilorin, Nigeria. Passionate about building systems that scale and products that matter.</>,
-              <>I&apos;m the solo founder of <span style={{ color: "var(--purple-light)" }}>AyeoLab</span> — a social workspace platform built for Nigerian university students, with a vision to expand across Africa. I also take freelance backend contracts via Fiverr and Upwork.</>,
-              <>When I&apos;m not shipping code, I write music under the artist name <span style={{ color: "var(--purple-light)" }}>Adisa</span>, explore Yoruba cultural identity, and think about how technology can serve underrepresented communities.</>,
-            ].map((text, i) => (
-              <p key={i} style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "0.95rem" }}>{text}</p>
             ))}
+
           </div>
 
         </div>

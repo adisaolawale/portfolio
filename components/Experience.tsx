@@ -1,28 +1,92 @@
 "use client";
 import Reveal from "./Reveal";
 
+// const experiences = [
+//   {
+//     year: "2024 – Present",
+//     role: "Founder & Backend Engineer",
+//     company: "Timely · Social Workspace Platform",
+//     desc: "Solo-building a production-grade platform for Nigerian university students. Designed a 1,740-line PostgreSQL schema, TypeScript/Express backend with Prisma and raw pg, a React Native mobile app, and integrations with Paystack, Cloudinary, and Gemini AI.",
+//     tags: ["TypeScript", "PostgreSQL", "React Native", "Redis"],
+//   },
+//   {
+//     year: "2024 – Present",
+//     role: "Freelance Backend Developer",
+//     company: "Fiverr · Upwork",
+//     desc: "Building production REST APIs for clients — auth, real-time features, caching, and full documentation. Stack: Node.js, Express, PostgreSQL, Redis, BullMQ, Swagger, Socket.io.",
+//     tags: ["Node.js", "Express", "Redis", "Swagger"],
+//   },
+//   {
+//     year: "2022 – Present",
+//     role: "CS Education Student",
+//     company: "University of Ilorin, Nigeria",
+//     desc: "Studying Computer Science Education with a deep interest in algorithms, complexity theory, and how technology intersects with teaching. Targeting an MSc abroad (Edinburgh / KTH) as the next step.",
+//     tags: ["Algorithms", "CS Theory", "Education"],
+//     gray: true,
+//   },
+// ];
+
+
 const experiences = [
   {
-    year: "2024 – Present",
-    role: "Founder & Backend Engineer",
-    company: "Timely · Social Workspace Platform",
-    desc: "Solo-building a production-grade platform for Nigerian university students. Designed a 1,740-line PostgreSQL schema, TypeScript/Express backend with Prisma and raw pg, a React Native mobile app, and integrations with Paystack, Cloudinary, and Gemini AI.",
-    tags: ["TypeScript", "PostgreSQL", "React Native", "Redis"],
-  },
-  {
-    year: "2024 – Present",
-    role: "Freelance Backend Developer",
-    company: "Fiverr · Upwork",
-    desc: "Building production REST APIs for clients — auth, real-time features, caching, and full documentation. Stack: Node.js, Express, PostgreSQL, Redis, BullMQ, Swagger, Socket.io.",
-    tags: ["Node.js", "Express", "Redis", "Swagger"],
-  },
-  {
-    year: "2022 – Present",
-    role: "CS Education Student",
-    company: "University of Ilorin, Nigeria",
-    desc: "Studying Computer Science Education with a deep interest in algorithms, complexity theory, and how technology intersects with teaching. Targeting an MSc abroad (Edinburgh / KTH) as the next step.",
-    tags: ["Algorithms", "CS Theory", "Education"],
+    year: "2023 - Present",
+    role: "B.Sc. (Ed.) Computer Science Student",
+    company: "University of Ilorin · Nigeria",
+    desc: "Studying Computer Science Education while developing practical expertise in software engineering, databases, algorithms, web development, backend systems, and educational technology through independent projects.",
+    tags: [
+      "Computer Science",
+      "Software Engineering",
+      "Algorithms",
+      "Education Technology",
+    ],
     gray: true,
+  },
+
+  {
+    year: "2024 - Present",
+    role: "Independent Software Developer",
+    company: "Personal Projects",
+    desc: "Designing and building full-stack applications and backend systems, working across database architecture, REST APIs, authentication, caching, background jobs, real-time communication, web applications, and mobile development.",
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Redis",
+      "Next.js",
+    ],
+  },
+
+  {
+    year: "2025 - Present",
+    role: "Backend & API Engineer",
+    company: "Independent Engineering Projects",
+    desc: "Building production-oriented backend systems with secure authentication, relational data modeling, caching, background processing, file uploads, real-time features, and comprehensive API documentation.",
+    tags: [
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Redis",
+      "JWT",
+      "BullMQ",
+      "Swagger",
+    ],
+  },
+
+  {
+    year: "2026 – Present",
+    role: "Founder & Software Engineer",
+    company: "Ayeo Lab · AI Student Workspace",
+    desc: "Building Ayeo, an AI-powered student workspace designed to help university students learn, study, organize their academic work, and become more productive through AI-powered tools, projects, communities, and collaboration.",
+    tags: [
+      "Python",
+      "FastAPI",
+      "Next.js",
+      "React Native",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "AI",
+    ],
   },
 ];
 
