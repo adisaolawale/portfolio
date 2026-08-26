@@ -31,7 +31,7 @@ export default function Hero() {
         minHeight: "100vh",
         display: "flex",
         alignItems: "center",
-        padding: "140px 60px 80px",
+        padding: "100px 60px 80px",
         position: "relative",
         overflow: "hidden",
       }}
