@@ -5,7 +5,7 @@ import { ThemeProvider } from "@/context/ThemeContext";
 import { Geist } from "next/font/google";
 import { cn } from "@/lib/utils";
 import { ThemeProvider as NextThemeProvider} from "@/components/provider/ThemeProvider";
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+
 
 const myFont = localFont({
   src: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="dark" className={cn("font-sans", geist.variable)}>
+    <html lang="en" data-theme="dark" className={cn("font-sans")}>
       <body className={myFont.className}>
         <NextThemeProvider>
           {children}

@@ -112,7 +112,7 @@ export default function Hero() {
           >
             Hi, I&apos;m <span style={{ color: "var(--accent-foreground)" }}>Olawale</span>
             <br />
-            I build things for the web.
+            I build things.
           </motion.h1>
 
           <motion.p
@@ -259,10 +259,10 @@ export default function Hero() {
               name: <span style={{ color: "#22c55e" }}>&apos;Olawale&apos;</span>,
             </div>
             <div style={{ paddingLeft: 12, color: "var(--muted-foreground)" }}>
-              skills: [<span style={{ color: "#22c55e" }}>&apos;TS&apos;, &apos;Node&apos;</span>],
+              skills: [<span style={{ color: "#22c55e" }}>&apos;TS&apos;, &apos;Node&apos;, &apos;Python&apos;</span>],
             </div>
             <div style={{ paddingLeft: 12, color: "var(--muted-foreground)" }}>
-              passion: <span style={{ color: "#22c55e" }}>&apos;the web&apos;</span>
+              passion: <span style={{ color: "#22c55e" }}>&apos;Softwares&apos;</span>
             </div>
             <div>{"};"}</div>
           </div>
