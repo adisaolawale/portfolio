@@ -160,7 +160,7 @@ export default function Hero() {
               View My Work
             </a>
             <a
-              href="/resume.pdf"
+              href="/Olawale_Adisa_CV.pdf"
               style={{
                 background: "transparent", color: "var(--text)",
                 border: "1px solid var(--border)",
